@@ -50,4 +50,4 @@ spec:
         - name: data-volume
           nfs:
             server: 10.60.1.15
-            path: /data/archive/archive/timelapse/back-yard
+            path: /data/timelapse/back-yard
